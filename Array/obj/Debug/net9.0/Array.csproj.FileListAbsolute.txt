@@ -1,0 +1,14 @@
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.AssemblyInfoInputs.cache
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.AssemblyInfo.cs
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.csproj.CoreCompileInputs.cache
+C:\Users\46336142825\Desktop\C# Microsoft\Array\bin\Debug\net9.0\Array.exe
+C:\Users\46336142825\Desktop\C# Microsoft\Array\bin\Debug\net9.0\Array.deps.json
+C:\Users\46336142825\Desktop\C# Microsoft\Array\bin\Debug\net9.0\Array.runtimeconfig.json
+C:\Users\46336142825\Desktop\C# Microsoft\Array\bin\Debug\net9.0\Array.dll
+C:\Users\46336142825\Desktop\C# Microsoft\Array\bin\Debug\net9.0\Array.pdb
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.dll
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\refint\Array.dll
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.pdb
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\Array.genruntimeconfig.cache
+C:\Users\46336142825\Desktop\C# Microsoft\Array\obj\Debug\net9.0\ref\Array.dll
